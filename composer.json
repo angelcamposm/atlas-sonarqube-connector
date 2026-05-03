@@ -1,0 +1,39 @@
+{
+    "name": "acamposm/atlas-sonarqube-connector",
+    "description": "A PHP connector for the SonarQube API.",
+    "license": "MIT",
+    "type": "library",
+    "version": "0.1.0",
+    "authors": [
+        {
+            "name": "Angel Campos",
+            "email": "acamposm@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.0",
+        "symfony/polyfill-mbstring": "^1.37"
+    },
+    "autoload": {
+        "psr-4": {
+            "Atlas\\Connectors\\SonarQube\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Atlas\\Connectors\\SonarQube\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-html coverage/html"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
